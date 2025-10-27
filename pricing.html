@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planos e Preços - DevForge</title>
+    <meta name="description" content="Conheça nossos planos de desenvolvimento web. Preços transparentes em BRL com opções Básico, Intermediário e Avançado. Solicite um orçamento personalizado.">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://devforge.com/pricing.html">
+    <meta property="og:title" content="Planos e Preços - DevForge">
+    <meta property="og:description" content="Conheça nossos planos de desenvolvimento web. Preços transparentes em BRL com opções Básico, Intermediário e Avançado.">
+    <meta property="og:image" content="https://devforge.com/assets/img/og-pricing.jpg">
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/particles.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Configurações Rápidas -->
+    <div class="config-panel" id="configPanel">
+        <button class="config-toggle" id="configToggle">
+            <i class="fas fa-cog"></i>
+        </button>
+        <div class="config-content">
+            <h5>Configurações</h5>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="toggleParticles">
+                <label class="form-check-label" for="toggleParticles">Partículas</label>
+            </div>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="toggleCodeEffects">
+                <label class="form-check-label" for="toggleCodeEffects">Efeitos de Código</label>
+            </div>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="toggleAnimations">
+                <label class="form-check-label" for="toggleAnimations">Animações</label>
+            </div>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="toggleTheme">
+                <label class="form-check-label" for="toggleTheme">Tema Escuro</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="logo-text">DevForge</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Quem Somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="pricing.html">Preços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contato</a>
+                    </li>
+                </ul>
+                <div class="theme-toggle ms-3">
+                    <button class="btn btn-sm btn-outline-light" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div id="particles-js"></div>
+        <div class="code-flying-bg"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="hero-title">Planos e <span class="text-gradient">Preços</span></h1>
+                    <p class="hero-subtitle">Soluções transparentes e personalizadas para cada necessidade. Preços em BRL com opção de visualização em outras moedas.</p>
+                    
+                    <!-- Seletor de Moeda -->
+                    <div class="currency-selector mt-4">
+                        <label class="form-label text-light me-3">Visualizar preços em:</label>
+                        <select class="form-select d-inline-block w-auto" id="currencySelector">
+                            <!-- Opções serão preenchidas via JavaScript -->
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tabela de Preços -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Escolha seu <span class="text-gradient">Plano</span></h2>
+                    <p class="section-subtitle">Planos completos para projetos de todos os tamanhos</p>
+                </div>
+            </div>
+            <div class="row" id="pricingTable">
+                <!-- Planos serão renderizados via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculadora de Personalização -->
+    <section class="section-padding bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Personalize seu <span class="text-gradient">Orçamento</span></h2>
+                    <p class="section-subtitle">Crie um orçamento sob medida para suas necessidades específicas</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div id="customizationCalculator">
+                        <!-- Calculadora será renderizada via JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Perguntas Frequentes -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Perguntas <span class="text-gradient">Frequentes</span></h2>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    Os preços são fixos ou podem variar?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Os valores apresentados são faixas de preço estimadas. O valor final pode variar dependendo da complexidade do projeto, prazos e funcionalidades específicas solicitadas. Fornecemos um orçamento detalhado após análise do seu projeto.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Qual é a forma de pagamento?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Trabalhamos com parcelamento em até 12x sem juros no cartão de crédito, ou à vista com 10% de desconto via PIX ou transferência bancária. Para projetos maiores, podemos estabelecer um plano de pagamento personalizado.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Inclui hospedagem e domínio?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Os planos não incluem hospedagem e domínio, pois preferimos que o cliente tenha controle total sobre seus assets. No entanto, oferecemos consultoria gratuita para escolha da melhor hospedagem e podemos auxiliar na configuração.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Qual o prazo de entrega?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Os prazos variam conforme a complexidade do projeto: Planos Básicos (15-20 dias), Intermediários (25-35 dias) e Avançados (40-60 dias). Prazos mais curtos podem ser negociados com acréscimo no valor.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    Oferecem manutenção pós-lançamento?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Sim, oferecemos planos de manutenção mensal que incluem atualizações de segurança, backups, suporte técnico e pequenas alterações. Os valores variam conforme a complexidade do site e nível de suporte desejado.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparação de Planos -->
+    <section class="section-padding bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Comparação <span class="text-gradient">Completa</span></h2>
+                    <p class="section-subtitle">Veja detalhadamente o que cada plano inclui</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Recurso</th>
+                                    <th>Básico</th>
+                                    <th>Intermediário</th>
+                                    <th>Avançado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Páginas Incluídas</td>
+                                    <td>Até 5</td>
+                                    <td>Até 10</td>
+                                    <td>Ilimitadas</td>
+                                </tr>
+                                <tr>
+                                    <td>Design Responsivo</td>
+                                    <td><i class="fas fa-check text-success"></i></td>
+                                    <td><i class="fas fa-check text-success"></i></td>
+                                    <td><i class="fas fa-check text-success"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>SEO Básico</td>
+                                    <td><i class="fas fa-check text-success"></i></td>
+                                    <td><i class="fas fa-check text-success"></i></td>
+                                    <td><i class="fas fa-check text-success"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>SEO Avançado</td>
+                                    <td><i class="fas fa-times text-muted"></i></td>
+                                    <td><i class="fas fa-times text-muted"></i></td>
+                                    <td><i class="fas fa-check text-success"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>Blog Integrado</td>
+                                    <td><i class="fas fa-times text-muted"></i></td>
+                                    <td><i class="fas fa-check text-success"></i></td>
+                                    <td><i class="fas fa-check text-success"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>E-commerce</td>
+                                    <td><i class="fas fa-times text-muted"></i></td>
+                                    <td><i class="fas fa-times text-muted"></i></td>
+                                    <td><i class="fas fa-check text-success"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>Painel Administrativo</td>
+                                    <td><i class="fas fa-times text-muted"></i></td>
+                                    <td><i class="fas fa-times text-muted"></i></td>
+                                    <td><i class="fas fa-check text-success"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>Suporte</td>
+                                    <td>Email</td>
+                                    <td>Email + Chat</td>
+                                    <td>24/7 Prioritário</td>
+                                </tr>
+                                <tr>
+                                    <td>Prazo de Entrega</td>
+                                    <td>15-20 dias</td>
+                                    <td>25-35 dias</td>
+                                    <td>40-60 dias</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="cta-section section-padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="cta-title">Não encontrou o que precisa?</h2>
+                    <p class="cta-subtitle">Entre em contato conosco para um orçamento totalmente personalizado de acordo com suas necessidades específicas.</p>
+                    <a href="contact.html" class="btn btn-primary btn-glow btn-lg me-3">Solicitar Orçamento</a>
+                    <a href="contact.html" class="btn btn-outline-light btn-lg">Falar com Especialista</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="footer-title">DevForge</h4>
+                    <p class="footer-text">Criamos soluções digitais inovadoras que impulsionam negócios e transformam experiências.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/devforge22?igsh=bHhqbDkwZ2N2bXRx" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/551197464316" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:forgedev106@gmail.com">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="footer-heading">Links Rápidos</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Quem Somos</a></li>
+                        <li><a href="pricing.html">Preços</a></li>
+                        <li><a href="contact.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-heading">Serviços</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Sites Institucionais</a></li>
+                        <li><a href="#">Landing Pages</a></li>
+                        <li><a href="#">E-commerce</a></li>
+                        <li><a href="#">Sistemas Web</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5 class="footer-heading">Contato</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fab fa-whatsapp"></i> (11) 9746-4316</li>
+                        <li><i class="fas fa-envelope"></i> forgedev106@gmail.com</li>
+                        <li><i class="fab fa-instagram"></i> @devforge22</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="footer-bottom">
+                        <p>&copy; 2025 DevForge. Todos os direitos reservados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    
+    <!-- JS Customizado -->
+    <script src="assets/js/theme-toggle.js"></script>
+    <script src="assets/js/particles-init.js"></script>
+    <script src="assets/js/config-panel.js"></script>
+    <script src="assets/js/pricing.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quem Somos - DevForge</title>
+    <meta name="description" content="Conheça a história, missão e visão da DevForge. Nossa equipe especializada está pronta para transformar suas ideias em realidade digital.">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://devforge.com/about.html">
+    <meta property="og:title" content="Quem Somos - DevForge">
+    <meta property="og:description" content="Conheça a história, missão e visão da DevForge. Nossa equipe especializada está pronta para transformar suas ideias em realidade digital.">
+    <meta property="og:image" content="https://devforge.com/assets/img/og-about.jpg">
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/particles.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Configurações Rápidas -->
+    <div class="config-panel" id="configPanel">
+        <button class="config-toggle" id="configToggle">
+            <i class="fas fa-cog"></i>
+        </button>
+        <div class="config-content">
+            <h5>Configurações</h5>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="toggleParticles">
+                <label class="form-check-label" for="toggleParticles">Partículas</label>
+            </div>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="toggleCodeEffects">
+                <label class="form-check-label" for="toggleCodeEffects">Efeitos de Código</label>
+            </div>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="toggleAnimations">
+                <label class="form-check-label" for="toggleAnimations">Animações</label>
+            </div>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="toggleTheme">
+                <label class="form-check-label" for="toggleTheme">Tema Escuro</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="logo-text">DevForge</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">Quem Somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pricing.html">Preços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contato</a>
+                    </li>
+                </ul>
+                <div class="theme-toggle ms-3">
+                    <button class="btn btn-sm btn-outline-light" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div id="particles-js"></div>
+        <div class="code-flying-bg"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="hero-title">Quem <span class="text-gradient">Somos</span></h1>
+                    <p class="hero-subtitle">Conheça a história por trás da DevForge e nossa paixão por criar soluções digitais extraordinárias</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- História -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title text-start">Nossa <span class="text-gradient">História</span></h2>
+                    <p class="lead">Fundada em 2020, a DevForge nasceu da visão de transformar ideias ambiciosas em realidade digital através de tecnologia de ponta e design inovador.</p>
+                    <p>Começamos como uma pequena equipe de desenvolvedores apaixonados por tecnologia, unidos pelo desejo de criar soluções que realmente fazem a diferença no mundo digital. Ao longo dos anos, crescemos e evoluímos, mas mantivemos nosso compromisso com a excelência e inovação.</p>
+                    <p>Hoje, somos uma equipe multidisciplinar de especialistas em desenvolvimento web, design UX/UI, marketing digital e tecnologia, trabalhando juntos para entregar projetos que superam expectativas.</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-visual">
+                        <div class="floating-stats">
+                            <div class="stat-item">
+                                <h3 data-counter="50" data-duration="2000">0</h3>
+                                <p>Projetos Entregues</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 data-counter="95" data-duration="2000">0</h3>
+                                <p>Clientes Satisfeitos</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 data-counter="3" data-duration="2000">0</h3>
+                                <p>Anos de Experiência</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 data-counter="15" data-duration="2000">0</h3>
+                                <p>Especialistas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Missão, Visão e Valores -->
+    <section class="section-padding bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Nossa <span class="text-gradient">Essência</span></h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-item text-center h-100">
+                        <div class="feature-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Missão</h3>
+                        <p>Desenvolver soluções digitais inovadoras que impulsionem o crescimento dos nossos clientes, combinando tecnologia de ponta com design excepcional para criar experiências memoráveis.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-item text-center h-100">
+                        <div class="feature-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Visão</h3>
+                        <p>Ser referência em desenvolvimento de soluções digitais na América Latina, reconhecida pela excelência técnica, inovação constante e impacto positivo na transformação digital das empresas.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-item text-center h-100">
+                        <div class="feature-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Valores</h3>
+                        <ul class="list-unstyled mt-3">
+                            <li><i class="fas fa-check text-success me-2"></i> Inovação Constante</li>
+                            <li><i class="fas fa-check text-success me-2"></i> Qualidade Superior</li>
+                            <li><i class="fas fa-check text-success me-2"></i> Transparência</li>
+                            <li><i class="fas fa-check text-success me-2"></i> Colaboração</li>
+                            <li><i class="fas fa-check text-success me-2"></i> Paixão por Tecnologia</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Nossa <span class="text-gradient">Jornada</span></h2>
+                    <p class="section-subtitle">Do passado ao futuro: nossa evolução e planos</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-year">2020</div>
+                                <h3 class="timeline-title">Fundação</h3>
+                                <p class="timeline-description">A DevForge foi fundada por um grupo de desenvolvedores visionários com o objetivo de revolucionar o desenvolvimento web.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-year">2021</div>
+                                <h3 class="timeline-title">Primeiros Grandes Projetos</h3>
+                                <p class="timeline-description">Conquistamos nossos primeiros clientes corporativos e entregamos projetos complexos que estabeleceram nossa reputação.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-year">2022</div>
+                                <h3 class="timeline-title">Expansão da Equipe</h3>
+                                <p class="timeline-description">Crescemos nossa equipe com especialistas em UX/UI, marketing digital e desenvolvimento mobile.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-year">2023</div>
+                                <h3 class="timeline-title">Reconhecimento do Mercado</h3>
+                                <p class="timeline-description">Fomos reconhecidos como uma das agências de desenvolvimento mais inovadoras do Brasil.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-year">2024</div>
+                                <h3 class="timeline-title">Expansão Internacional</h3>
+                                <p class="timeline-description">Planejamos expandir nossas operações para outros países da América Latina, começando pela Argentina e Chile.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-year">2025</div>
+                                <h3 class="timeline-title">IA e Inovação</h3>
+                                <p class="timeline-description">Foco em integrar inteligência artificial em nossas soluções e desenvolver produtos próprios inovadores.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipe -->
+    <section class="section-padding bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Nossa <span class="text-gradient">Equipe</span></h2>
+                    <p class="section-subtitle">Conheça os especialistas por trás do sucesso da DevForge</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Carlos Silva">
+                        </div>
+                        <h3 class="team-name">Carlos Silva</h3>
+                        <p class="team-role">CEO & Fundador</p>
+                        <p class="team-bio">Visionário com 10+ anos em desenvolvimento de software e estratégia digital.</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Ana Santos">
+                        </div>
+                        <h3 class="team-name">Ana Santos</h3>
+                        <p class="team-role">Diretora de Design</p>
+                        <p class="team-bio">Especialista em UX/UI com paixão por criar experiências digitais memoráveis.</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-behance"></i></a>
+                            <a href="#"><i class="fab fa-dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Ricardo Oliveira">
+                        </div>
+                        <h3 class="team-name">Ricardo Oliveira</h3>
+                        <p class="team-role">CTO</p>
+                        <p class="team-bio">Especialista em arquitetura de software e tecnologias emergentes.</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-stack-overflow"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Marina Costa">
+                        </div>
+                        <h3 class="team-name">Marina Costa</h3>
+                        <p class="team-role">Head de Marketing</p>
+                        <p class="team-bio">Estrategista digital com expertise em growth hacking e analytics.</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="footer-title">DevForge</h4>
+                    <p class="footer-text">Criamos soluções digitais inovadoras que impulsionam negócios e transformam experiências.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/devforge22?igsh=bHhqbDkwZ2N2bXRx" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/551197464316" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:forgedev106@gmail.com">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="footer-heading">Links Rápidos</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Quem Somos</a></li>
+                        <li><a href="pricing.html">Preços</a></li>
+                        <li><a href="contact.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-heading">Serviços</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Sites Institucionais</a></li>
+                        <li><a href="#">Landing Pages</a></li>
+                        <li><a href="#">E-commerce</a></li>
+                        <li><a href="#">Sistemas Web</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5 class="footer-heading">Contato</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fab fa-whatsapp"></i> (11) 9746-4316</li>
+                        <li><i class="fas fa-envelope"></i> forgedev106@gmail.com</li>
+                        <li><i class="fab fa-instagram"></i> @devforge22</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="footer-bottom">
+                        <p>&copy; 2025 DevForge. Todos os direitos reservados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    
+    <!-- JS Customizado -->
+    <script src="assets/js/theme-toggle.js"></script>
+    <script src="assets/js/particles-init.js"></script>
+    <script src="assets/js/config-panel.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

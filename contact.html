@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - DevForge</title>
+    <meta name="description" content="Entre em contato com a DevForge para orçamentos, dúvidas e projetos. Estamos prontos para transformar suas ideias em realidade digital.">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://devforge.com/contact.html">
+    <meta property="og:title" content="Contato - DevForge">
+    <meta property="og:description" content="Entre em contato com a DevForge para orçamentos, dúvidas e projetos. Estamos prontos para transformar suas ideias em realidade digital.">
+    <meta property="og:image" content="https://devforge.com/assets/img/og-contact.jpg">
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/particles.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Configurações Rápidas -->
+    <div class="config-panel" id="configPanel">
+        <button class="config-toggle" id="configToggle">
+            <i class="fas fa-cog"></i>
+        </button>
+        <div class="config-content">
+            <h5>Configurações</h5>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="toggleParticles">
+                <label class="form-check-label" for="toggleParticles">Partículas</label>
+            </div>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="toggleCodeEffects">
+                <label class="form-check-label" for="toggleCodeEffects">Efeitos de Código</label>
+            </div>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="toggleAnimations">
+                <label class="form-check-label" for="toggleAnimations">Animações</label>
+            </div>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="toggleTheme">
+                <label class="form-check-label" for="toggleTheme">Tema Escuro</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="logo-text">DevForge</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Quem Somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pricing.html">Preços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contato</a>
+                    </li>
+                </ul>
+                <div class="theme-toggle ms-3">
+                    <button class="btn btn-sm btn-outline-light" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div id="particles-js"></div>
+        <div class="code-flying-bg"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="hero-title">Entre em <span class="text-gradient">Contato</span></h1>
+                    <p class="hero-subtitle">Pronto para transformar sua ideia em realidade? Nossa equipe está aqui para ajudar no seu próximo projeto digital.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário de Contato -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card shadow-lg">
+                        <div class="card-header bg-primary text-white">
+                            <h3 class="card-title mb-0">
+                                <i class="fas fa-paper-plane me-2"></i>
+                                Solicite um Orçamento
+                            </h3>
+                        </div>
+                        <div class="card-body p-5">
+                            <form id="contactForm" novalidate>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-4">
+                                            <label for="name" class="form-label">Nome Completo *</label>
+                                            <input type="text" class="form-control" id="name" name="name" required>
+                                            <div class="form-text">Como gostaria de ser chamado</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-4">
+                                            <label for="email" class="form-label">Email *</label>
+                                            <input type="email" class="form-control" id="email" name="email" required>
+                                            <div class="form-text">Seu melhor email para contato</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-4">
+                                            <label for="phone" class="form-label">Telefone/WhatsApp *</label>
+                                            <input type="tel" class="form-control" id="phone" name="phone" required>
+                                            <div class="form-text">Inclua DDD - ex: (11) 99999-9999</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-4">
+                                            <label for="company" class="form-label">Empresa</label>
+                                            <input type="text" class="form-control" id="company" name="company">
+                                            <div class="form-text">Opcional</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-group mb-4">
+                                    <label for="projectType" class="form-label">Tipo de Projeto *</label>
+                                    <select class="form-select" id="projectType" name="projectType" required>
+                                        <option value="">Selecione o tipo de projeto</option>
+                                        <option value="website">Site Institucional</option>
+                                        <option value="landing-page">Landing Page</option>
+                                        <option value="ecommerce">Loja Virtual (E-commerce)</option>
+                                        <option value="app">Aplicativo Mobile</option>
+                                        <option value="system">Sistema Web</option>
+                                        <option value="redesign">Redesign de Site</option>
+                                        <option value="seo">Otimização SEO</option>
+                                        <option value="consulting">Consultoria</option>
+                                        <option value="other">Outro</option>
+                                    </select>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-4">
+                                            <label for="projectBudget" class="form-label">Orçamento Previsto</label>
+                                            <select class="form-select" id="projectBudget" name="budget">
+                                                <option value="">Selecione uma faixa</option>
+                                                <option value="1000-3000">R$ 1.000 - R$ 3.000</option>
+                                                <option value="3000-7000">R$ 3.000 - R$ 7.000</option>
+                                                <option value="7000-15000">R$ 7.000 - R$ 15.000</option>
+                                                <option value="15000+">Acima de R$ 15.000</option>
+                                                <option value="not-sure">Ainda não sei</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-4">
+                                            <label for="projectDeadline" class="form-label">Prazo Desejado *</label>
+                                            <select class="form-select" id="projectDeadline" name="deadline" required>
+                                                <option value="">Selecione o prazo</option>
+                                                <option value="urgent">Urgente (1-2 semanas)</option>
+                                                <option value="short">Curto prazo (1 mês)</option>
+                                                <option value="medium">Médio prazo (2-3 meses)</option>
+                                                <option value="long">Longo prazo (3+ meses)</option>
+                                                <option value="flexible">Prazo flexível</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-group mb-4">
+                                    <label for="projectDescription" class="form-label">Descreva seu Projeto *</label>
+                                    <textarea class="form-control" id="projectDescription" name="message" rows="5" 
+                                              placeholder="Nos conte sobre seu projeto, objetivos, funcionalidades desejadas, público-alvo e qualquer informação relevante..." 
+                                              required></textarea>
+                                    <div class="form-text">Quanto mais detalhes, mais preciso será nosso orçamento</div>
+                                </div>
+
+                                <!-- Novos Campos Adicionados -->
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-4">
+                                            <label for="projectPages" class="form-label">Número Aproximado de Páginas</label>
+                                            <select class="form-select" id="projectPages" name="pages">
+                                                <option value="">Selecione</option>
+                                                <option value="1-5">1-5 páginas</option>
+                                                <option value="6-10">6-10 páginas</option>
+                                                <option value="11-20">11-20 páginas</option>
+                                                <option value="20+">Mais de 20 páginas</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-4">
+                                            <label for="projectFeatures" class="form-label">Funcionalidades Desejadas</label>
+                                            <select class="form-select" id="projectFeatures" name="features" multiple>
+                                                <option value="design-responsivo">Design Responsivo</option>
+                                                <option value="seo">Otimização SEO</option>
+                                                <option value="blog">Sistema de Blog</option>
+                                                <option value="ecommerce">E-commerce</option>
+                                                <option value="payment">Integração com Pagamento</option>
+                                                <option value="admin">Painel Administrativo</option>
+                                                <option value="multilingual">Site Multilíngue</option>
+                                                <option value="api">Integração com API</option>
+                                            </select>
+                                            <div class="form-text">Segure Ctrl para selecionar múltiplas opções</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-group mb-4">
+                                    <label class="form-label">Como nos conheceu? *</label>
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="referral" id="google" value="google" required>
+                                                <label class="form-check-label" for="google">Google</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="referral" id="instagram" value="instagram">
+                                                <label class="form-check-label" for="instagram">Instagram</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="referral" id="linkedin" value="linkedin">
+                                                <label class="form-check-label" for="linkedin">LinkedIn</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="referral" id="indication" value="indication">
+                                                <label class="form-check-label" for="indication">Indicação</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="referral" id="portfolio" value="portfolio">
+                                                <label class="form-check-label" for="portfolio">Portfólio</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="referral" id="otherSource" value="other">
+                                                <label class="form-check-label" for="otherSource">Outro</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-group mb-4">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="newsletter" name="newsletter" checked>
+                                        <label class="form-check-label" for="newsletter">
+                                            Desejo receber novidades e dicas sobre desenvolvimento web e tecnologia
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="form-group mb-4">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="privacy" name="privacy" required>
+                                        <label class="form-check-label" for="privacy">
+                                            Concordo com a <a href="#" data-bs-toggle="modal" data-bs-target="#privacyModal">política de privacidade</a> *
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-primary btn-glow btn-lg">
+                                        <i class="fas fa-paper-plane me-2"></i>
+                                        Enviar Solicitação
+                                    </button>
+                                    <p class="text-muted mt-2 small">Respondemos em até 2 horas úteis</p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Informações de Contato -->
+    <section class="section-padding bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Outras Formas de <span class="text-gradient">Contato</span></h2>
+                    <p class="section-subtitle">Escolha a forma de contato que preferir</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="contact-method text-center">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>Telefone/WhatsApp</h4>
+                        <p class="contact-info">(11) 9746-4316</p>
+                        <p class="contact-hours">Segunda a Sexta, 9h às 18h</p>
+                        <div class="contact-buttons">
+                            <a href="tel:+551197464316" class="btn btn-outline-light btn-sm me-2">Ligar</a>
+                            <a href="https://wa.me/551197464316" class="btn btn-success btn-sm" target="_blank">
+                                <i class="fab fa-whatsapp me-1"></i>WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="contact-method text-center">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email</h4>
+                        <p class="contact-info">forgedev106@gmail.com</p>
+                        <p class="contact-hours">Respondemos em até 2h</p>
+                        <a href="mailto:forgedev106@gmail.com" class="btn btn-outline-light btn-sm">Enviar Email</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="contact-method text-center">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <h4>Instagram</h4>
+                        <p class="contact-info">@devforge22</p>
+                        <p class="contact-hours">Siga para ver nossos trabalhos</p>
+                        <a href="https://www.instagram.com/devforge22?igsh=bHhqbDkwZ2N2bXRx" 
+                           class="btn btn-outline-light btn-sm" target="_blank">
+                            <i class="fab fa-instagram me-1"></i>Seguir
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Status de Atendimento em Tempo Real -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="status-card text-center">
+                        <div class="status-indicator online">
+                            <i class="fas fa-circle me-2"></i>
+                            Online - Disponível para contato
+                        </div>
+                        <p class="status-message mt-2">Tempo médio de resposta: <strong>2 horas</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa e Localização -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Nossa <span class="text-gradient">Localização</span></h2>
+                    <p class="section-subtitle">Atendemos em toda região de São Paulo e remotamente para todo Brasil</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card">
+                        <div class="card-body p-0">
+                            <!-- Mapa placeholder - substitua por embed real do Google Maps -->
+                            <div class="map-placeholder bg-light" style="height: 400px; display: flex; align-items: center; justify-content: center;">
+                                <div class="text-center">
+                                    <i class="fas fa-map-marker-alt fa-3x text-primary mb-3"></i>
+                                    <h5>Atendimento em São Paulo</h5>
+                                    <p class="text-muted">e remotamente para todo Brasil</p>
+                                    <div class="mt-3">
+                                        <a href="https://wa.me/551197464316" class="btn btn-primary me-2" target="_blank">
+                                            <i class="fab fa-whatsapp me-1"></i>Agendar Visita
+                                        </a>
+                                        <a href="#" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#meetingModal">
+                                            <i class="fas fa-video me-1"></i>Reunião Online
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processo de Trabalho -->
+    <section class="section-padding bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Como <span class="text-gradient">Trabalhamos</span></h2>
+                    <p class="section-subtitle">Nosso processo simples e eficiente para seu projeto</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="process-step text-center">
+                        <div class="step-number">1</div>
+                        <h4>Consulta</h4>
+                        <p>Conversamos para entender suas necessidades e objetivos</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="process-step text-center">
+                        <div class="step-number">2</div>
+                        <h4>Orçamento</h4>
+                        <p>Preparamos proposta detalhada com prazos e valores</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="process-step text-center">
+                        <div class="step-number">3</div>
+                        <h4>Desenvolvimento</h4>
+                        <p>Criamos seu projeto com acompanhamento constante</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="process-step text-center">
+                        <div class="step-number">4</div>
+                        <h4>Entrega</h4>
+                        <p>Lançamento e suporte pós-entrega garantido</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Rápido -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Dúvidas <span class="text-gradient">Frequentes</span></h2>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="contactFaq">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqContact1">
+                                    Qual o prazo para resposta?
+                                </button>
+                            </h2>
+                            <div id="faqContact1" class="accordion-collapse collapse show" data-bs-parent="#contactFaq">
+                                <div class="accordion-body">
+                                    Respondemos todas as solicitações de orçamento em até <strong>2 horas úteis</strong>. Para dúvidas simples via WhatsApp, o retorno é normalmente em poucos minutos.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqContact2">
+                                    Preciso ter todas as informações do projeto definidas?
+                                </button>
+                            </h2>
+                            <div id="faqContact2" class="accordion-collapse collapse" data-bs-parent="#contactFaq">
+                                <div class="accordion-body">
+                                    Não! Podemos agendar uma reunião inicial gratuita para entender suas necessidades e ajudar a definir os requisitos do projeto. Essa consultoria é sem compromisso.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqContact3">
+                                    Vocês atendem empresas de outros estados?
+                                </button>
+                            </h2>
+                            <div id="faqContact3" class="accordion-collapse collapse" data-bs-parent="#contactFaq">
+                                <div class="accordion-body">
+                                    Sim! Trabalhamos com clientes de todo o Brasil através de reuniões online. A distância não é um impedimento para criarmos juntos um projeto incrível.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqContact4">
+                                    Qual a forma de pagamento?
+                                </button>
+                            </h2>
+                            <div id="faqContact4" class="accordion-collapse collapse" data-bs-parent="#contactFaq">
+                                <div class="accordion-body">
+                                    Trabalhamos com parcelamento em até 12x, PIX com desconto ou boleto. Para projetos maiores, criamos um plano de pagamento personalizado.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqContact5">
+                                    Oferecem suporte após o lançamento?
+                                </button>
+                            </h2>
+                            <div id="faqContact5" class="accordion-collapse collapse" data-bs-parent="#contactFaq">
+                                <div class="accordion-body">
+                                    Sim! Oferecemos planos de manutenção mensal que incluem atualizações, backups, suporte técnico e pequenas alterações.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Política de Privacidade -->
+    <div class="modal fade" id="privacyModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Política de Privacidade</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Nós da DevForge valorizamos sua privacidade. Coletamos apenas informações necessárias para:</p>
+                    <ul>
+                        <li>Entrar em contato para orçamentos</li>
+                        <li>Enviar atualizações sobre seu projeto</li>
+                        <li>Oferecer conteúdo relevante sobre desenvolvimento web</li>
+                    </ul>
+                    <p>Seus dados nunca serão compartilhados com terceiros sem sua autorização.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Entendi</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Agendamento de Reunião -->
+    <div class="modal fade" id="meetingModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Agendar Reunião Online</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <i class="fas fa-video fa-3x text-primary mb-3"></i>
+                    <p>Vamos conversar sobre seu projeto por videochamada?</p>
+                    <p class="text-muted">Escolha a melhor forma de agendamento:</p>
+                    <div class="d-grid gap-2">
+                        <a href="https://wa.me/551197464316?text=Olá! Gostaria de agendar uma reunião online para discutir meu projeto." 
+                           class="btn btn-success" target="_blank">
+                            <i class="fab fa-whatsapp me-2"></i>Agendar via WhatsApp
+                        </a>
+                        <a href="mailto:forgedev106@gmail.com?subject=Agendamento de Reunião&body=Olá, gostaria de agendar uma reunião online para discutir meu projeto." 
+                           class="btn btn-primary">
+                            <i class="fas fa-envelope me-2"></i>Agendar via Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="footer-title">DevForge</h4>
+                    <p class="footer-text">Criamos soluções digitais inovadoras que impulsionam negócios e transformam experiências.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/devforge22?igsh=bHhqbDkwZ2N2bXRx" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/551197464316" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:forgedev106@gmail.com">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="footer-heading">Links Rápidos</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Quem Somos</a></li>
+                        <li><a href="pricing.html">Preços</a></li>
+                        <li><a href="contact.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-heading">Serviços</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Sites Institucionais</a></li>
+                        <li><a href="#">Landing Pages</a></li>
+                        <li><a href="#">E-commerce</a></li>
+                        <li><a href="#">Sistemas Web</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5 class="footer-heading">Contato</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fab fa-whatsapp"></i> (11) 9746-4316</li>
+                        <li><i class="fas fa-envelope"></i> forgedev106@gmail.com</li>
+                        <li><i class="fab fa-instagram"></i> @devforge22</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="footer-bottom">
+                        <p>&copy; 2025 DevForge. Todos os direitos reservados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    
+    <!-- JS Customizado -->
+    <script src="assets/js/theme-toggle.js"></script>
+    <script src="assets/js/particles-init.js"></script>
+    <script src="assets/js/config-panel.js"></script>
+    <script src="assets/js/form.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <style>
+        .contact-method {
+            padding: 2rem;
+            background: var(--card-bg);
+            border-radius: var(--radius-2xl);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            height: 100%;
+        }
+
+        .contact-method:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--glow-primary);
+        }
+
+        .contact-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+        }
+
+        .contact-icon i {
+            font-size: 2rem;
+            color: white;
+        }
+
+        .contact-info {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-hours {
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .status-card {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: var(--radius-2xl);
+            border: 1px solid var(--border-color);
+        }
+
+        .status-indicator {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius-full);
+            font-weight: 600;
+        }
+
+        .status-indicator.online {
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--success);
+            border: 1px solid var(--success);
+        }
+
+        .status-indicator.offline {
+            background: rgba(239, 68, 68, 0.1);
+            color: var(--error);
+            border: 1px solid var(--error);
+        }
+
+        .process-step {
+            padding: 2rem 1rem;
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 auto 1.5rem;
+        }
+
+        .process-step h4 {
+            margin-bottom: 1rem;
+            font-family: var(--font-heading);
+        }
+
+        .process-step p {
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 768px) {
+            .contact-buttons {
+                flex-direction: column;
+            }
+            
+            .contact-buttons .btn {
+                width: 100%;
+                margin-bottom: 0.5rem;
+            }
+        }
+    </style>
+</body>
+</html>
